@@ -1,0 +1,21 @@
+Metadata-Version: 2.4
+Name: chama-manager
+Version: 0.1.0
+Summary: Chama Manager — savings group management system (server + desktop + portal)
+Requires-Python: >=3.11
+Requires-Dist: fastapi>=0.110
+Requires-Dist: uvicorn[standard]>=0.29
+Requires-Dist: sqlalchemy>=2.0
+Requires-Dist: alembic>=1.13
+Requires-Dist: argon2-cffi>=23.1
+Requires-Dist: reportlab>=4.0
+Requires-Dist: openpyxl>=3.1
+Requires-Dist: jinja2>=3.1
+Requires-Dist: python-multipart>=0.0.9
+Provides-Extra: dev
+Requires-Dist: pytest>=8.0; extra == "dev"
+Requires-Dist: httpx>=0.27; extra == "dev"
+Provides-Extra: desktop
+Requires-Dist: PySide6>=6.6; extra == "desktop"
+Provides-Extra: postgres
+Requires-Dist: psycopg[binary]>=3.1; extra == "postgres"
